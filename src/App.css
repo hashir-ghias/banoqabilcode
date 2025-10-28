@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.background {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+}
+.facebook-post {
+  background-color: rgb(227, 242, 255);
+  width: 47vw;
+  height: 80vh;
+  border-radius: 20px;
+  box-shadow: 10px 20px 40px 20px gray;
+}
+.header {
+  padding-left: 20px;
+}
+.post-image {
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.post-img {
+  padding-top: 40px;
+  width: 47vw;
+  height: 60vh;
+  overflow: hidden;
+}
+.footer {
+  display: flex;
+  gap: 140px;
+  justify-content: center;
+  padding-top: 40px;
+}
+.card {
+  background-color: gray;
+  width: 30vw;
+  height: 70vh;
+  border-radius: 20px;
+  justify-content: center;
+}
+.card-image {
+  width: 100%;
+  border-radius: 20px;
+}
+.offbulb {
+  width: 20vw;
+  text-align: center;
+  font-size: xx-large;
+  border: 2px solid black;
+}
+.onbulb {
+  width: 20vw;
+  text-align: center;
+  font-size: xx-large;
+  border: 2px solid black;
+  background-color: yellow;
+  box-shadow: 0px 0px 40px 20px rgb(206, 206, 24);
+
+}
+.toggle-button {
+  padding: 10px;
+  background-color: rgb(213, 206, 206);
+  border: 1px solid gray;
+  margin-left: 140px;
+}
